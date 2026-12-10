@@ -76,7 +76,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 - **Optional ToF/LiDAR module:** a ranging sensor may be considered as an additional input for detecting and assessing objects near the road. Its integration, effectiveness, limitations and ability to support object classification require engineering evaluation and testing.
 
-*Caveat: without the ToF/LiDAR option populated, classification remains gradient-pattern based and should be described to stakeholders as "heat-signature detection," not verified species/size classification.*
+*Caveat: animal detection and classification have not been validated, with or without an additional ranging sensor. Their performance must be evaluated through testing.*
 
 ### 2.3 Hardware Split — Master vs. Slave Beacon
 
