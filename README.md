@@ -72,7 +72,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 ### 2.2 Sensor Suite Clarification *(v1.1 revision)*
 
 - **PIR motion sensor:** re-scoped as a **short-range local trigger only, effective to approximately 12–15 m**, consistent with real PIR/Fresnel-lens performance. It is no longer claimed to provide 100 m-radius coverage.
-- **Grid-EYE 8×8 thermal array:** performs detection over the full 100 m master-beacon range via **thermal gradient dynamics** (spatial/temporal contrast against background, motion of the thermal blob across the 8×8 grid) rather than absolute mass/height measurement, which an 8×8 array cannot physically resolve.
+- **Grid-EYE 8×8 thermal array:** considered as one possible sensor for detecting temperature patterns and their changes over time. Its suitability for detecting animals, including the achievable range and field of view for a specific sensor model, has not been established. Detection performance, false alarms and missed detections require testing. Other sensor technologies or combinations may be considered.
 - **Optional ToF/LiDAR module:** an add-on connector is provided for a Time-of-Flight or LiDAR ranging module, enabling distance-based size estimation for higher-confidence object classification (e.g., distinguishing a moose from a person or a sun-warmed boulder) in deployments where false-positive/false-negative rates need tightening beyond thermal-gradient-only detection.
 
 *Caveat: without the ToF/LiDAR option populated, classification remains gradient-pattern based and should be described to stakeholders as "heat-signature detection," not verified species/size classification.*
@@ -85,7 +85,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - Optics: bidirectional high-brightness RGB LED driver
 - Power: integrated LiFePO₄ charge controller optimized for sub-zero operation
 - Role: passive actuator — receives mesh commands, activates accordingly, no local heavy processing
-- **Grid-EYE 8×8 thermal array:** considered as one possible sensor for detecting temperature patterns and their changes over time. Its suitability for detecting animals, including the achievable range and field of view for a specific sensor model, has not been established. Detection performance, false alarms and missed detections require testing. Other sensor technologies or combinations may be considered.
+-  
 **Master beacon (local hub — 10% of network)**, the "eyes and brain" of a 100 m segment (~€41 fully loaded):
 - Main processor: higher-performance multicore MCU for real-time thermal data filtering and lightweight on-device logic
 - Detection: Grid-EYE 8×8 thermal array (120° FOV, Poka-Yoke alignment marker) + short-range PIR + ambient light sensor + optional ToF/LiDAR
