@@ -147,7 +147,7 @@ This figure excludes installation, labor, communications, maintenance and other 
 |---|---|---|---|
 | 1 | Threaded joints loosen under vibration/thermal cycling | Bayonet latch + mechanical detent pin | Design change made; detent cold-cycle fatigue **not yet bench-tested** |
 | 1b | Polyurethane damper stiffens/embrittles near -40 °C | Arctic-grade TPU/silicone hybrid, Tg ≤ -55 °C | Material spec upgraded; **cyclic plow-strike fatigue test pending** |
-| 2 | PIR claimed at 100 m (physically unrealistic) | PIR re-scoped to 12–15 m local trigger; Grid-EYE handles 100 m via thermal-gradient dynamics | Resolved on paper; **field false-positive/negative rate not yet measured** |
+| 2 | Animal detection range and reliability are unverified | Evaluate thermal, PIR and other sensor options | Sensor range, coverage, false alarms and missed detections require testing |
 | 2b | Mass/height classification claimed from 8×8 thermal array (not physically possible) | Claim downgraded to gradient-pattern detection; optional ToF/LiDAR module for real classification | Resolved for base config; **classification accuracy only as good as optional module, if populated** |
 | 3 | No published power budget; 45–60 day autonomy unverified | Adaptive Duty-Cycle <-20 °C, supercapacitor pulse buffering, passive MCU/CIGS waste-heat warming | Mitigations added; **full state-by-state power budget and cold-chamber runtime test still outstanding — highest-priority open item** |
 | 4 | LFP voltage sag under pulsed alarm load at -40 °C could trip BMS cutoff | Supercapacitor stage isolates pulse loads from the cell | Architecturally sound; **needs bench validation under -40 °C pulsed load** |
