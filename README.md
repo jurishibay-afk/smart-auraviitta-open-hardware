@@ -79,7 +79,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 ### 2.3 Hardware Split — Master vs. Slave Beacon
 
-**Slave beacon (standard node — 90% of network)**, optimized for ultra-low power and low BOM cost (~€20):
+**Standard beacon (approximately 80% of nodes):**
 - MCU: low-power microcontroller (e.g., ESP32-C3 or STM32L series)
 - Radio: 868 MHz sub-GHz transceiver for mesh routing
 - Optics: bidirectional high-brightness RGB LED driver
