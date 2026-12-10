@@ -73,7 +73,8 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 - **PIR motion sensor:** re-scoped as a **short-range local trigger only, effective to approximately 12–15 m**, consistent with real PIR/Fresnel-lens performance. It is no longer claimed to provide 100 m-radius coverage.
 - **Grid-EYE 8×8 thermal array:** considered as one possible sensor for detecting temperature patterns and their changes over time. Its suitability for detecting animals, including the achievable range and field of view for a specific sensor model, has not been established. Detection performance, false alarms and missed detections require testing. Other sensor technologies or combinations may be considered.
-- **Optional ToF/LiDAR module:** an add-on connector is provided for a Time-of-Flight or LiDAR ranging module, enabling distance-based size estimation for higher-confidence object classification (e.g., distinguishing a moose from a person or a sun-warmed boulder) in deployments where false-positive/false-negative rates need tightening beyond thermal-gradient-only detection.
+
+- **Optional ToF/LiDAR module:** a ranging sensor may be considered as an additional input for detecting and assessing objects near the road. Its integration, effectiveness, limitations and ability to support object classification require engineering evaluation and testing.
 
 *Caveat: without the ToF/LiDAR option populated, classification remains gradient-pattern based and should be described to stakeholders as "heat-signature detection," not verified species/size classification.*
 
