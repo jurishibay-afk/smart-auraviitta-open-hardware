@@ -165,9 +165,8 @@ This figure excludes installation, labor, communications, maintenance and other 
 
 **Proposed Phase 2 — public roads:** deployment on regional and national highways should follow successful field validation, including dedicated tests of the flex joint, housing, optical section, and full system under snow/ice loading from plowing equipment — and completion of the outstanding validations listed in the Risk Mitigation table above.
 #### Benchmark Comparison: ADDWS (Sweden, Road 108) vs. Älyviitta
-* **Trafikverket ADDWS Pilot:** Proven highly effective (66% reduction in wildlife-vehicle collisions) using PTZ cameras, radars, and VMS signs. However, deployment cost was ~€300,000 for a single point-based fauna passage.
-* **Älyviitta Positioning:** Designed as a complementary, highly scalable **linear coverage layer** for long un-fenced road corridors where point-based camera/radar setups are economically unviable.
----
+* **Trafikverket ADDWS Pilot:** An example of an animal detection and driver warning system in Sweden. Its reported performance and costs require verification against original sources.
+* **Älyviitta Positioning:** A proposed complementary approach for roadside warning. Its feasibility, effectiveness and costs have not yet been validated.
 
 Open for international engineering collaboration, university research, and municipal-level road-safety pilot projects.
 
