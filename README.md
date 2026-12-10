@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/ae06a8ff-81d0-4d36-9819-ce5cb965f7af
 
 ---
 
-## 1. Installation Layout and Mesh Topology
+
 
 ## 1. Proposed Installation Layout and Mesh Topology
 
