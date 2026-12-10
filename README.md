@@ -85,7 +85,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - Optics: bidirectional high-brightness RGB LED driver
 - Power: integrated LiFePO₄ charge controller optimized for sub-zero operation
 - Role: passive actuator — receives mesh commands, activates accordingly, no local heavy processing
-
+- **Grid-EYE 8×8 thermal array:** considered as one possible sensor for detecting temperature patterns and their changes over time. Its suitability for detecting animals, including the achievable range and field of view for a specific sensor model, has not been established. Detection performance, false alarms and missed detections require testing. Other sensor technologies or combinations may be considered.
 **Master beacon (local hub — 10% of network)**, the "eyes and brain" of a 100 m segment (~€41 fully loaded):
 - Main processor: higher-performance multicore MCU for real-time thermal data filtering and lightweight on-device logic
 - Detection: Grid-EYE 8×8 thermal array (120° FOV, Poka-Yoke alignment marker) + short-range PIR + ambient light sensor + optional ToF/LiDAR
