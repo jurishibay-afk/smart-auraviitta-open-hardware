@@ -87,7 +87,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - Role: passive actuator — receives mesh commands, activates accordingly, no local heavy processing
 -  **Master beacon (approximately 20% of nodes):**
    - Main processor: higher-performance multicore MCU for real-time thermal data filtering and lightweight on-device logic
-- Detection: Grid-EYE 8×8 thermal array (120° FOV, Poka-Yoke alignment marker) + short-range PIR + ambient light sensor + optional ToF/LiDAR
+- Detection: possible options include a thermal array, PIR sensor and optional ToF/LiDAR. Sensor selection, range, field of view and detection performance require evaluation and testing.
 - Cellular telemetry: NB-IoT/LTE-M modem with eSIM, reporting status to a national traffic management platform (e.g., Digitraffic)
 - Radio: 868 MHz sub-GHz mesh node
 - Firmware: Dynamic Green Wave routing algorithm and daily Heartbeat self-diagnostic protocol
