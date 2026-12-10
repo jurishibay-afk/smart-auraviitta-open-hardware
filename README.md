@@ -1,4 +1,7 @@
-
+> **⚠️ Project Status: Concept / Open Specification**  
+> *Älyviitta (MooseWarden) is an open-source road-safety hardware concept. No physical prototype or field tests have been completed yet. Sensor performance, energy autonomy in winter, warning signaling, and cost estimates require further engineering validation and field research.*
+> 
+> ---
 
 
 
