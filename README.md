@@ -34,17 +34,17 @@ https://github.com/user-attachments/assets/ae06a8ff-81d0-4d36-9819-ce5cb965f7af
 
 ## 1. Installation Layout and Mesh Topology
 
-The system is installed along both sides of the road and consists of two device types.
+## 1. Proposed Installation Layout and Mesh Topology
 
-**Standard slave beacons** make up 90% of the network, spaced at 20-meter intervals. Their core function is receiving mesh alert packets and instantly triggering visual indicators.
+One proposed configuration places roadside beacons approximately 20 meters apart on both sides of the road.
 
-**Master beacons** make up 10% of the network, placed every 100 meters (every fifth pole). They carry thermal-imaging sensors to detect animals approaching from the treeline.
+In this configuration, approximately every fifth beacon on each side would be a sensor-equipped master node. This corresponds to roughly 20% master nodes and 80% standard nodes, with approximately 100 meters between master nodes on the same side of the road.
 
-To eliminate blind spots, each master beacon has a thermal sensor with a 120° field of view aimed at the forest edge. The 100 m spacing gives adjacent master beacons roughly 50% overlap in detection coverage for redundancy.
+Standard nodes would receive and relay alert messages and activate visual indicators. Master nodes would additionally use sensors to detect possible animal presence near the road.
 
-To prevent orientation errors during field installation, each master beacon has a clearly visible directional marker, allowing road maintenance crews to quickly aim the thermal sensor at the treeline rather than the roadway.
+The choice of sensors, their orientation, detection range and spacing remain open design questions. An assumed field of view and spacing alone do not establish 50% coverage overlap or eliminate blind spots. Coverage, redundancy, radio reliability and end-to-end alert latency require modelling and testing.
 
-A motion sensor supplements wildlife detection, and an ambient light sensor allows the system to switch smoothly between day and night modes.
+A motion sensor and an ambient light sensor may also be considered, depending on the final detection and power-management design.
 
 ---
 https://github.com/user-attachments/assets/a9680daf-9bc8-4f93-8144-9c08eb91fc38
