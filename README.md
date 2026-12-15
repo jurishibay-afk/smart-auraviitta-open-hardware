@@ -25,7 +25,7 @@ Dedicated to Finland, Sweden, Norway, and all Nordic lands • 2026
 
 ## Licensing
 
-Unless otherwise stated, the original written documentation, diagrams, images, PDF files and videos in this repository are dedicated to the public under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Unless otherwise stated, the original written documentation, diagrams, images, PDF files and videos in this repository  are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 You may share, copy, modify and use these materials commercially, provided that you give appropriate credit to the original author, link to the original repository, indicate whether changes were made, and do not imply endorsement by the author.
 
