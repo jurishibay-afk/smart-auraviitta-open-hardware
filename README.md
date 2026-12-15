@@ -22,6 +22,7 @@ Dedicated to Finland, Sweden, Norway, and all Nordic lands • 2026
 **Concept author and creator:** Roman Kemov
 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
 ## Licensing
 
 Unless otherwise stated, the original written documentation, diagrams, images, PDF files and videos in this repository are dedicated to the public under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
