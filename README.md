@@ -7,7 +7,7 @@
 
 
 
-# 🌲 Älyviitta (Smart Auraviitta) — Open Hardware Road Safety Infrastructure
+# 🌲 Älyviitta (Smart Auraviitta) — Älyviitta (Smart Auraviitta) — Open Road-Safety Hardware Concept
 ![Älyviitta Exploded View](alyviitta-exploded-view-en.png.png)
 
 **Pohjoinen Aloite (Northern Initiative)**
