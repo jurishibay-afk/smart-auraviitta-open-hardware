@@ -150,18 +150,17 @@ This figure excludes installation, labor, communications, maintenance and other 
 
 ### Risk Mitigation & Technical Caveats (v1.1)
 
-| # | v1.0 Risk Identified | v1.1 Mitigation Adopted | Status |
+| # | Identified Risk / Challenge | Proposed Concept Solution | Status & Next Steps |
 |---|---|---|---|
-| 1 | Threaded joints loosen under vibration/thermal cycling | Bayonet latch + mechanical detent pin | Design change made; detent cold-cycle fatigue **not yet bench-tested** |
-| 1b | Polyurethane damper stiffens/embrittles near -40 °C | Arctic-grade TPU/silicone hybrid, Tg ≤ -55 °C | Material spec upgraded; **cyclic plow-strike fatigue test pending** |
-| 2 | Animal detection range and reliability are unverified | Evaluate thermal, PIR and other sensor options | Sensor range, coverage, false alarms and missed detections require testing |
-| 2b | Animal size and species classification are unverified | Consider thermal sensors and optional ranging sensors | Classification accuracy requires evaluation and testing |
-| 3 | No published power budget; 45–60 day autonomy unverified | Adaptive Duty-Cycle <-20 °C, supercapacitor pulse buffering, passive MCU/CIGS waste-heat warming | Mitigations added; **full state-by-state power budget and cold-chamber runtime test still outstanding — highest-priority open item** |
-| 4 | LFP voltage sag under pulsed alarm load at -40 °C could trip BMS cutoff | Supercapacitor stage isolates pulse loads from the cell | Architecturally sound; **needs bench validation under -40 °C pulsed load** |
-| 4b | Sub-GHz mesh latency unknown for multi-hop alarm propagation | Priority alert channel, <20 ms/hop design target | Target only, **not yet measured end-to-end across realistic hop counts** |
-| 4c | Antenna icing degrades mesh range in snow/rime conditions | Superhydrophobic anti-icing coating | Mitigation added; **effectiveness under real rime-ice accretion not field-tested** |
-| 4d | Beacon height vs. real plow windrow height in Lapland | 1.2–1.5 m housing height specified | Partial; **site-specific snow-load survey still needed per corridor** |
+| 1 | Mechanical joints loosening under vibration and thermal cycling | Bayonet latch with mechanical detent pin | Design concept; engagement and fatigue at -40 °C require bench testing |
+| 2 | Polyurethane damper stiffening near -40 °C | Arctic-grade TPU/silicone hybrid (Tg ≤ -55 °C) | Material target selected; cold-temperature bend and fatigue testing pending |
+| 3 | Animal detection range, false alarms and classification | Evaluate thermal, PIR and optional ranging sensors | Unverified; sensor performance requires modelling and field testing |
+| 4 | Power autonomy during polar night and sub-zero temperatures | Adaptive duty cycle, supercapacitors, passive thermal coupling | Hypothesis; state-by-state power budget and cold-chamber testing required |
+| 5 | LFP voltage sag under pulsed load at extreme cold | Supercapacitor buffering stage | Architecture proposed; electrical bench testing under -40 °C pending |
+| 6 | Sub-GHz mesh latency across multiple hops | Priority alert channel design target (<20 ms/hop) | Design target; end-to-end multi-hop latency testing required |
 
+| 7 | Antenna and optical housing icing in winter | Superhydrophobic coatings and geometry | Proposed measure; effectiveness under rime ice unverified |
+| 8 | Snowpack and plow windrow clearance | Nominal 1.2–1.5 m height; variable placement | Partial; site-specific snow-load surveys required per corridor |
 ---
 
 ## 7. Deployment Plan and Target Applications
