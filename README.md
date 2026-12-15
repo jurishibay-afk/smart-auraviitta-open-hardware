@@ -168,7 +168,7 @@ This figure excludes installation, labor, communications, maintenance and other 
 | 2 | Polyurethane damper stiffening near -40 °C | Arctic-grade TPU/silicone hybrid (Tg ≤ -55 °C) | Material target selected; cold-temperature bend and fatigue testing pending |
 | 3 | Animal detection range, false alarms and classification | Evaluate thermal, PIR and optional ranging sensors | Unverified; sensor performance requires modelling and field testing |
 | 4 | Power autonomy during polar night and sub-zero temperatures | Adaptive duty cycle, supercapacitors, passive thermal coupling | Hypothesis; state-by-state power budget and cold-chamber testing required |
-| 5 | LFP voltage sag under pulsed load at extreme cold | Supercapacitor buffering stage | Architecture proposed; electrical bench testing under -40 °C pending |
+| 5 | Battery voltage sag under pulsed load at extreme cold | Supercapacitor buffering stage | Architecture proposed; electrical bench testing under -40 °C pending |
 | 6 | Sub-GHz mesh latency across multiple hops | Priority alert channel design target (<20 ms/hop) | Design target; end-to-end multi-hop latency testing required |
 | 7 | Antenna and optical housing icing in winter | Superhydrophobic coatings and geometry | Proposed measure; effectiveness under rime ice unverified |
 | 8 | Snowpack and plow windrow clearance | Nominal 1.2–1.5 m height; variable placement | Partial; site-specific snow-load surveys required per corridor |
