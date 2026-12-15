@@ -22,6 +22,16 @@ Dedicated to Finland, Sweden, Norway, and all Nordic lands • 2026
 **Concept author and creator:** Roman Kemov
 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+## Licensing
+
+Unless otherwise stated, the original written documentation, diagrams, images, PDF files and videos in this repository are dedicated to the public under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share, copy, modify and use these materials commercially, provided that you give appropriate credit to the original author, link to the original repository, indicate whether changes were made, and do not imply endorsement by the author.
+
+The names “Älyviitta” and “MooseWarden”, project logos and personal names are not automatically granted as trademarks by this license.
+
+Any third-party materials, including music, fonts, external images or platform-generated assets, may be subject to separate terms and are not covered unless explicitly stated.
+
 
 ![Älyviitta - Moose Warning System](poster.png)
 ---
