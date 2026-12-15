@@ -2,6 +2,7 @@
 > *Älyviitta (MooseWarden) is an open-source road-safety hardware concept. No physical prototype or field tests have been completed yet. Sensor performance, energy autonomy in winter, warning signaling, and cost estimates require further engineering validation and field research.*
 > 
 > ---
+> 
 
 
 
@@ -98,7 +99,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - MCU: low-power microcontroller (e.g., ESP32-C3 or STM32L series)
 - Radio: 868 MHz sub-GHz transceiver for mesh routing
 - Optics: bidirectional high-brightness RGB LED driver
-- Power: integrated LiFePO₄ charge controller optimized for sub-zero operation
+- Power: proposed battery-management and charging system; chemistry, cold-temperature charging behavior and protection strategy require evaluation
 - Role: passive actuator — receives mesh commands, activates accordingly, with no local heavy processing.
 
 **Master beacon (approximately 20% of nodes):**
