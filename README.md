@@ -73,7 +73,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 *Caveat: the detent mechanism itself must be validated for repeated engage/disengage cycles at -40 °C, since detent springs and pin/socket tolerances are also subject to cold-embrittlement — this has not yet been bench-tested.*
 
-- **Section 6 — Solar cap:** flexible CIGS solar shell, 360° rotating mount. Master beacons additionally integrate a Grid-EYE 8×8 thermal array, motion sensor, ambient light sensor, and an NB-IoT/LTE-M cellular chip.
+- **Section 6 — Solar cap:** a proposed flexible solar element, potentially using CIGS technology. Solar geometry, mounting, available area and energy yield require evaluation. Additional sensor and cellular modules may be considered for master nodes, subject to system integration, power and environmental testing.
 - **Section 5 — Optical housing:** clear polycarbonate tube housing bidirectional RGB LED arrays (red/green), directional per side.
 - **Section 4 — Electronics module:** sealed enclosure housing the main MCU and the 868 MHz sub-GHz mesh radio.
 - **Section 3 — Battery module:** a proposed battery compartment. LiFePO₄ is one possible chemistry. Cell selection, dimensions, usable capacity, low-temperature operation and charging require evaluation. The potential structural role of the battery module also requires mechanical design and testing.
