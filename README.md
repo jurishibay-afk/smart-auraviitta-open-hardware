@@ -20,7 +20,9 @@ Dedicated to Finland, Sweden, Norway, and all Nordic lands • 2026
 
  
 **Concept author and creator:** Roman Kemov
-**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
 ![Älyviitta - Moose Warning System](poster.png)
 ---
 https://github.com/user-attachments/assets/ae06a8ff-81d0-4d36-9819-ce5cb965f7af
