@@ -98,13 +98,14 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - Radio: 868 MHz sub-GHz transceiver for mesh routing
 - Optics: bidirectional high-brightness RGB LED driver
 - Power: integrated LiFePO₄ charge controller optimized for sub-zero operation
-- Role: passive actuator — receives mesh commands, activates accordingly, no local heavy processing
-  **Master beacon (approximately 20% of nodes):**
-   - Main processor: higher-performance multicore MCU for real-time thermal data filtering and lightweight on-device logic
+- Role: passive actuator — receives mesh commands, activates accordingly, with no local heavy processing.
+
+**Master beacon (approximately 20% of nodes):**
+- Main processor: a higher-performance MCU for proposed thermal-data processing and lightweight on-device logic
 - Detection: possible options include a thermal array, PIR sensor and optional ToF/LiDAR. Sensor selection, range, field of view and detection performance require evaluation and testing.
-- Cellular telemetry: NB-IoT/LTE-M modem with eSIM, reporting status to a national traffic management platform (e.g., Digitraffic)
-- Radio: 868 MHz sub-GHz mesh node
-- Firmware: Dynamic Green Wave routing algorithm and daily Heartbeat self-diagnostic protocol
+- Cellular telemetry: a possible future option for reporting device status to a compatible traffic-management platform; integration, coverage and authorization require evaluation.
+- Radio: a proposed 868 MHz sub-GHz mesh node, subject to regulatory and engineering verification
+- Firmware: proposed routing and self-diagnostic functions; no validated firmware implementation is currently available
 
 ---
 
