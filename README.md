@@ -119,11 +119,16 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 *Caveat: this is a protocol design target, not a measured/confirmed figure. Actual per-hop latency depends on the specific sub-GHz radio's air-time, channel contention, and the mesh stack's arbitration scheme under real multi-hop, multi-collision-domain conditions. This number needs to be validated with instrumented field or bench testing across a realistic hop count (a moose crossing a two-lane road happens in 2–4 seconds — end-to-end sector-formation latency across the worst-case number of hops, not just the best-case single hop, is the number that actually matters and should be published once measured.)*
 
-**Directional Threat Focus:** when a master beacon detects an animal, the alarm response is spatially directional rather than uniform:
-- **Epicenter (red):** roughly 10 beacons at the point of incursion light solid red, on the side of the road the animal is approaching from only.
-- **Lateral boundary (green):** roughly 20 beacons in each direction along the corridor light green, creating a sharp red/green visual contrast that instinctively directs driver attention to the exact threat location during braking, rather than diffusing attention across the whole corridor.
-- **Dynamic tracking:** if the animal crosses the road into the opposite treeline, the mesh network re-computes and shifts the red epicenter / green boundary sectors in real time to follow the animal's trajectory.
-- **Reset:** once the animal exits the detection radius back into forest, the sector reverts to deep-sleep standby.
+**Proposed directional warning logic:** if a validated detection event is generated, the system could activate a localized warning pattern rather than illuminating the entire corridor uniformly. The exact colors, brightness, timing, affected beacon count and warning geometry would require human-factors research, road-authority review and field testing.
+
+Possible concept scenarios include:
+
+- **Local warning zone:** a group of nearby beacons could display a warning color on the side of the road associated with the detection event.
+- **Adjacent corridor markers:** neighboring beacons could use a different visual state to indicate the approximate boundaries of the warning zone.
+- **Dynamic updates:** if reliable tracking were demonstrated, the active warning zone could be updated as the detected object changes position.
+- **Reset:** after the event ends, the system could return to its normal low-power state, subject to the final detection and control logic.
+
+These scenarios are conceptual. The system has not been tested, and no claim is made that the proposed colors or patterns will reliably influence driver behavior.
 
 ---
 
