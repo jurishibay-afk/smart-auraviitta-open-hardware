@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/ae06a8ff-81d0-4d36-9819-ce5cb965f7af
 
 Älyviitta is an open-source concept for a distributed wireless mesh network of intelligent roadside beacons acting as an "active fence." It is designed to provide drivers with early warning of wildlife — moose and reindeer — entering the roadway on regional and national highways, reducing collision risk.
 
-> **Changelog v1.0 → v1.1:** This revision incorporates five engineering corrections identified during an independent technical audit of v1.0, covering mechanical fastening, sensor claims, power budget, cold-weather battery behavior, and mesh latency. Several items below are stated as **design targets pending field/lab validation**, not as confirmed performance — see the Risk Mitigation table in Section 6.
+> **Changelog v1.0 → v1.1:** > **Changelog v1.0 → v1.1:** This revision incorporates design clarifications and risk notes developed during an internal review of the v1.0 concept. The changes address mechanical fastening, sensor assumptions, power requirements, cold-weather battery behavior and mesh latency. Several items below are stated as **design targets pending field/lab validation**, not as confirmed performance — see the Risk Mitigation table in Section 6.
 
 ---
 
