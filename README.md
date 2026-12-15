@@ -147,6 +147,7 @@ The previously suggested component costs of €20 per standard beacon and €41 
 For an illustrative configuration of 100 beacons per kilometer of road across both sides, including 80 standard nodes and 20 master nodes, the arithmetic total at these target costs is €2,420. The actual number of beacons depends on the installation layout.
 
 This figure excludes installation, labor, communications, maintenance and other lifecycle costs. A detailed cost assessment is needed. Comparison with wildlife fencing requires reliable data and consideration of the different functions and effectiveness of the two measures.
+
 ### Risk Mitigation & Technical Caveats (v1.1)
 
 | # | v1.0 Risk Identified | v1.1 Mitigation Adopted | Status |
