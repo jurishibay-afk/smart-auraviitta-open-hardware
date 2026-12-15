@@ -84,7 +84,8 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 ### 2.2 Sensor Suite Clarification *(v1.1 revision)*
 
-- **PIR motion sensor:** re-scoped as a **short-range local trigger only, effective to approximately 12–15 m**, consistent with real PIR/Fresnel-lens performance. It is no longer claimed to provide 100 m-radius coverage.
+- **PIR motion sensor:** re-scoped as a **short-range local trigger only, - **PIR motion sensor:** may be considered as a short-range local trigger. Its actual range and reliability depend on the selected sensor, optics, mounting geometry and environmental conditions, and require testing.
+- **, consistent with real PIR/Fresnel-lens performance. It is no longer claimed to provide 100 m-radius coverage.
 - **Grid-EYE 8×8 thermal array:** considered as one possible sensor for detecting temperature patterns and their changes over time. Its suitability for detecting animals, including the achievable range and field of view for a specific sensor model, has not been established. Detection performance, false alarms and missed detections require testing. Other sensor technologies or combinations may be considered.
 
 - **Optional ToF/LiDAR module:** a ranging sensor may be considered as an additional input for detecting and assessing objects near the road. Its integration, effectiveness, limitations and ability to support object classification require engineering evaluation and testing.
