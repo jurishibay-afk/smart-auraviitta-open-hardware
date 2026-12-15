@@ -69,7 +69,7 @@ Each beacon is a slim, smooth cylinder, 25 mm in diameter and 1.2–1.5 m long.
 
 Section-to-section joints previously used flush internal threading. **This has been replaced with a bayonet-style latch incorporating a spring-loaded mechanical detent pin.** Sections are aligned, rotated a partial turn (~30–45°) to seat, and the detent pin snaps into a locking groove, preventing the joint from backing out under vibration (traffic-induced micro-vibration, plow strikes) or thermal cycling (-40 °C ↔ +25 °C). Assembly remains tool-free — push, twist, and the detent audibly/tactilely confirms lock. A visible witness mark on the collar indicates full engagement for installers.
 
-Concentric copper contact rings and spring-loaded pogo pins remain the electrical interconnect between Sections 6, 5, 4, and 3, now seated against a positively-latched mechanical joint rather than relying on thread friction alone. IP68 sealing is retained via silicone O-rings at each bayonet collar.
+Concentric copper contact rings and spring-loaded pogo pins remain the electrical interconnect between Sections 6, 5, 4, and 3, now seated against a positively-latched mechanical joint rather than relying on thread friction alone. Silicone O-rings are proposed for sealing at the bayonet collars. An IP-rated enclosure is a design target; the final protection level requires standardized testing.
 
 *Caveat: the detent mechanism itself must be validated for repeated engage/disengage cycles at -40 °C, since detent springs and pin/socket tolerances are also subject to cold-embrittlement — this has not yet been bench-tested.*
 
