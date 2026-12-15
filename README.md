@@ -134,9 +134,9 @@ These scenarios are conceptual. The system has not been tested, and no claim is 
 
 ## 5. Northern Survival Physics
 
-During polar night (*kaamos*), the vertical 360° CIGS panel collects diffuse ambient light even at low solar elevation angles. The LiFePO₄ pack's rated capacity, combined with the Adaptive Duty-Cycle and passive micro-heating strategies in Section 3, is targeted to provide 45–60 days of continuous unattended operation in full darkness — **pending the full power-budget and cold-chamber validation noted in Section 3.**
+Energy collection during the polar night (kaamos), cold-temperature battery behavior, and winter weather resilience (such as icing, snow accumulation and condensation) are key engineering challenges that require evaluation, modeling and testing under arctic conditions.
 
-The optical housing carries a hydrophobic coating so wet snow sheds under its own weight and traffic-induced micro-vibration. Final condensation-prevention strategy (beyond IP68 seals and breathable membranes) will be confirmed through field trials across +5 °C to -30 °C temperature swings.
+While vertical 360° CIGS panels can collect diffuse ambient light during twilight, energy yield during extended periods of low solar elevation and polar night depends heavily on local conditions, snow cover and shading. The anticipated autonomy and weather-resistance claims remain design targets and hypotheses that must be validated through laboratory and field testing.
 
 ---
 
