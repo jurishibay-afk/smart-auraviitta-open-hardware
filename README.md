@@ -122,11 +122,9 @@ The previously mentioned 45–60 day autonomy period is an unverified design tar
 
 ## 4. Radio, Snow/Ice Resilience, and Directional Alarm Logic *(v1.1 revision)*
 
-**Antenna icing protection:** the mesh radio antenna (Section 6) is treated with a superhydrophobic anti-icing coating to reduce rime-ice accumulation, which can otherwise detune the antenna and degrade mesh range precisely during the icing conditions the system targets.
+**Antenna and snow exposure:** antenna placement, optical-module height, icing protection and snow-clearance requirements remain open design questions. The nominal beacon dimensions do not guarantee clearance above roadside snowbanks or plow windrows. These parameters must be evaluated against site-specific snow conditions, maintenance practices and the selected installation method.
 
-**Snow-height clearance:** the optical section (Section 5) and antenna are positioned **1.2–1.5 m above grade**, intended to remain above typical roadside snowpack and plow windrows in target deployment regions.
-
-*Caveat: 1.2–1.5 m is the beacon's total housing height, not a guaranteed clearance above snow — in northern Finland/Lapland, plow-thrown windrows regularly exceed 1–1.5 m along heavily-plowed shoulders. This figure should be confirmed against site-specific snow-load survey data per deployment corridor, not assumed uniformly sufficient.*
+Possible mitigation measures include antenna placement, hydrophobic or anti-icing coatings, protective geometry and adjustment of the optical module height. Their effectiveness and durability require laboratory and field testing.
 
 **Mesh alert latency target — priority protocol:** alert packets (animal detection, sector red/green state changes) are routed on a dedicated high-priority channel/slot ahead of routine heartbeat and telemetry traffic, with a **design target of <20 ms per hop** for alert-class packets.
 
