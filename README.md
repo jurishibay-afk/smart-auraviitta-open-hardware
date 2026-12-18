@@ -149,7 +149,7 @@ These scenarios are conceptual. The system has not been tested, and no claim is 
 
 Energy collection during the polar night (kaamos), cold-temperature battery behavior, and winter weather resilience (such as icing, snow accumulation and condensation) are key engineering challenges that require evaluation, modeling and testing under arctic conditions.
 
-While vertical 360° CIGS panels can collect diffuse ambient light during twilight, energy yield during extended periods of low solar elevation and polar night depends heavily on local conditions, snow cover and shading. The anticipated autonomy and weather-resistance claims remain design targets and hypotheses that must be validated through laboratory and field testing.
+A proposed vertical solar configuration, potentially using CIGS technology, might collect some diffuse ambient light during twilight. Actual energy yield during extended periods of low solar elevation or polar night would depend on local light conditions, snow cover, shading, surface orientation and the selected technology. This requires measurement and modelling.
 
 ---
 
