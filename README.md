@@ -79,7 +79,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 - **Section 4 — Electronics module:** sealed enclosure housing the main MCU and the 868 MHz sub-GHz mesh radio.
 - **Section 3 — Battery module:** a proposed battery compartment. LiFePO₄ is one possible chemistry. Cell selection, dimensions, usable capacity, low-temperature operation and charging require evaluation. The potential structural role of the battery module also requires mechanical design and testing.
 - **Section 2 — Flex joint:** now specified as **Arctic-Grade TPU/Silicone Hybrid, glass transition temperature ≤ -55 °C** *(v1.1 revision, replacing generic polyurethane)*. This is a proposed material target intended to preserve flexibility below the preliminary -40 °C operating target. The actual deflection range, recovery behavior and fracture resistance under plow contact require material characterization and cyclic mechanical testing.
-- **Section 1 — Anchor:** pointed high-strength composite ground spike for direct driving into frozen soil.
+- **Section 1 — Anchor:** a proposed pointed composite or metal ground spike. Installation method, soil compatibility, pull-out resistance and behavior in frozen ground require mechanical and field testing.
 
 *Caveat: TPU/silicone hybrid Tg of -55 °C is a materials datasheet target for the compound class; the specific formulation, wall thickness, and fatigue life under repeated plow-strike loading at -40 °C still require cyclic bend testing before this claim can be considered field-confirmed.*
 
