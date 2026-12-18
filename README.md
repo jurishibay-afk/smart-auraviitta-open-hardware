@@ -177,7 +177,7 @@ This figure excludes installation, labor, communications, maintenance and other 
 
 ## 7. Deployment Plan and Target Applications
 
-**Primary use case — autumn wildlife activity:** collision risk rises during dark autumn months, particularly during moose rutting season and before stable snow cover forms. Älyviitta can provide active roadside warning in this window without exposure to snowplow equipment.
+**Primary use case — autumn wildlife activity:** wildlife–vehicle collision risk may be elevated during dark autumn months, including the moose rutting season and the period before stable snow cover forms. Älyviitta is proposed as an active roadside-warning concept for this period; its effectiveness, reliability and suitability for road-maintenance conditions require validation.
 
 **Proposed Phase 1 pilot — Arctic snowmobile trails:** official snowmobile routes in Lapland could serve as a controlled environment for initial winter testing of cold-temperature operation, mesh reliability, battery performance, thermal detection, and visibility — without heavy road-construction equipment involved.
 
