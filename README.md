@@ -17,7 +17,8 @@
 Dedicated to Finland, Sweden, Norway, and all Nordic lands • 2026
 
 
- **[Download Älyviitta Technical Concept (PDF)](alyviitta-technical-concept-en.pdf)**
+ **[Download Älyviitta Technical Concept (PDF v2.0)](alyviitta-technical-concept-en.pdf)**  
+ *Note: The PDF outlines a version 2.0 research concept, extended specifications, and a validation roadmap. Like this README, it describes an engineering design concept; no physical prototypes or field tests have been completed yet.*
 
  
 **Concept author and creator:** Roman Kemov
