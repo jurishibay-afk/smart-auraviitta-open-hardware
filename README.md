@@ -92,7 +92,7 @@ Concentric copper contact rings and spring-loaded pogo pins remain the electrica
 
 *Caveat: animal detection and classification have not been validated, with or without an additional ranging sensor. Their performance must be evaluated through testing.*
 
-### 2.3 Hardware Split — Master vs. Slave Beacon
+### 2.3 Hardware Split — Master vs. Standard Beacon
 
 **Standard beacon (approximately 80% of nodes):**
 - MCU: low-power microcontroller (e.g., ESP32-C3 or STM32L series)
